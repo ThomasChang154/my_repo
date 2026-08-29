@@ -7,7 +7,7 @@ fi
 
 mkdir -p "${1}"
 
-config_list=$(find . -maxdepth 1 -type f | grep -E '^\./\..*$' | sed 's/\.\///g')
+config_list=$(find . -maxdepth 1 | grep -E '^\./\..*$' | sed 's/\.\///g')
 file_location=$(pwd -P)
 
 for config_contents in ${config_list}
