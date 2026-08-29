@@ -12,5 +12,5 @@ file_location=$(pwd -P)
 
 for config_contents in ${config_list}
 do
-	ln -fs ${file_location}/${config_contents} ${1}/${config_contents}
+	ln -fs ${file_location}/${config_contents} ${1}/${config_contents}_link
 done
