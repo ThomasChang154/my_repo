@@ -1,1 +1,9 @@
-/home/thomas/.gitconfig
+[user]
+	name = Thomas Chang
+	email = changthomas154@gmail.com
+[core]
+	editor = vim
+[color]
+	ui = true
+[init]
+	defaultBranch = main
